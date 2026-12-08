@@ -22,6 +22,7 @@
   <ul>
     <li>las conversaciones del chat;</li>
     <li>tus notas;</li>
+    <li>tus recordatorios;</li>
     <li>la memoria: los datos sobre ti que le pides recordar (por ejemplo, «recuerda que mi perro se llama Toby»);</li>
     <li>los ajustes: tu nombre y ciudad si los escribes, la sensibilidad, el color de la bolita y si ya
       completaste la bienvenida;</li>
@@ -29,8 +30,8 @@
   </ul>
   <p>Nada de esto se envía al desarrollador ni a nadie más.</p>
 
-  <h2>2. Qué se descarga y de dónde</h2>
-  <p>Fénix solo usa internet para descargar sus modelos, cuando tú lo pides:</p>
+  <h2>2. Cuándo usa internet</h2>
+  <p>Fénix usa internet solo en estos casos, y siempre porque tú lo pides. Primero, para descargar sus modelos:</p>
   <ul>
     <li>el modelo de lenguaje Qwen2.5-1.5B-Instruct (1,1 GB), desde <b>huggingface.co</b>;</li>
     <li>el detector de la frase «Fénix, despierta» (modelo de Vosk en español, unos 40 MB), desde
@@ -38,6 +39,13 @@
   </ul>
   <p>Al descargar, esos sitios reciben lo que recibe cualquier sitio web al bajar un archivo (por ejemplo, tu
     dirección IP). Fénix no les envía nada más. También puedes importar el modelo desde un archivo, sin internet.</p>
+  <p>Además, si le preguntas:</p>
+  <ul>
+    <li><b>el clima:</b> Fénix envía el nombre de la ciudad (la que dices o la de Ajustes) a <b>open-meteo.com</b>
+      para saber el tiempo. No envía tu ubicación del GPS. Datos del clima: Open-Meteo.com (CC BY 4.0);</li>
+    <li><b>las noticias:</b> Fénix descarga los titulares de <b>news.google.com</b>. No envía ningún dato tuyo.</li>
+  </ul>
+  <p>Sin internet, Fénix dice que no puede consultarlo y no intenta la conexión.</p>
 
   <h2>3. El micrófono</h2>
   <p>Fénix usa el micrófono para dos cosas:</p>
@@ -53,38 +61,49 @@
       Las respuestas en voz alta usan el lector de voz del sistema.</li>
   </ul>
 
-  <h2>4. Mostrarse sobre otras apps</h2>
+  <h2>4. Contactos, llamadas y mensajes</h2>
+  <p>Si das el permiso de contactos, Fénix los lee dentro del teléfono para encontrar a quién llamar o escribir
+    cuando se lo pides. Los contactos no se guardan aparte ni salen del teléfono. Antes de llamar, de abrir tus
+    mensajes o WhatsApp, Fénix siempre te pregunta y te lee el nombre y el número. Fénix no envía SMS por su
+    cuenta: abre tu app de mensajes o WhatsApp con el texto escrito y tú tocas enviar. Lo que envíes queda sujeto a
+    la política de esa app.</p>
+
+  <h2>5. Mostrarse sobre otras apps</h2>
   <p>Si das el permiso «Mostrar sobre otras apps», Fénix dibuja la bolita encima de lo que estés usando mientras
     habla contigo. Fénix no lee lo que hay en tu pantalla.</p>
 
-  <h2>5. Otros permisos</h2>
+  <h2>6. Otros permisos</h2>
   <ul>
     <li><b>Notificaciones:</b> para la notificación que indica que Fénix está escuchando.</li>
     <li><b>Iniciar al encender el teléfono:</b> para volver a escuchar «Fénix, despierta» si lo tenías activado.</li>
     <li><b>Vibración:</b> para avisarte cuando se despierta.</li>
-    <li><b>Internet:</b> solo para las descargas de la sección 2 y para las compras de la sección 6.</li>
+    <li><b>Alarmas y recordatorios:</b> para que los recordatorios suenen a la hora exacta y para poner alarmas en
+      el reloj del teléfono.</li>
+    <li><b>Llamadas:</b> para llamar al contacto que confirmaste.</li>
+    <li><b>Internet y estado de la red:</b> solo para lo de la sección 2 y para las compras de la sección 7, y para
+      saber si hay conexión antes de intentarlo.</li>
   </ul>
 
-  <h2>6. Compras</h2>
+  <h2>7. Compras</h2>
   <p>En la versión de Google Play puedes hacer un aporte opcional («Apoya el proyecto»). El pago lo procesa
     Google Play. Fénix no ve tu tarjeta ni tus datos de pago; solo recibe de Google Play si tienes un aporte, para
     desbloquear los colores de agradecimiento. Google trata esos datos según su propia política de
     privacidad.</p>
 
-  <h2>7. Reportar una respuesta</h2>
+  <h2>8. Reportar una respuesta</h2>
   <p>Si mantienes pulsada una respuesta de Fénix puedes reportarla. Fénix abre en tu navegador un reporte nuevo en
     GitHub con esa respuesta y el motivo, para que lo revises antes de enviarlo. No incluye tu pregunta, pero la
     respuesta puede contener datos tuyos (por ejemplo, tu nombre o una nota): bórralos antes de enviar. Los
     reportes en GitHub son públicos y necesitan una cuenta de GitHub. Si no lo envías, no sale nada.</p>
 
-  <h2>8. Sin analítica ni anuncios</h2>
+  <h2>9. Sin analítica ni anuncios</h2>
   <p>Fénix no incluye anuncios, rastreadores ni herramientas de analítica o de informes de errores. No crea
     cuentas ni pide tu correo.</p>
 
-  <h2>9. Niños</h2>
+  <h2>10. Niños</h2>
   <p>Fénix no está dirigida a menores de 13 años.</p>
 
-  <h2>10. Cómo borrar tus datos</h2>
+  <h2>11. Cómo borrar tus datos</h2>
   <p>Todo está en tu teléfono, así que tú lo controlas. Para borrarlo:</p>
   <ul>
     <li>desinstala Fénix, o</li>
@@ -92,10 +111,10 @@
   </ul>
   <p>Las notas también se pueden borrar desde la propia app, pidiéndoselo a Fénix.</p>
 
-  <h2>11. Cambios</h2>
+  <h2>12. Cambios</h2>
   <p>Si esta política cambia, se publicará aquí con una nueva fecha.</p>
 
-  <h2>12. Contacto</h2>
+  <h2>13. Contacto</h2>
   <p>Escribe tus dudas en la página del proyecto en GitHub:
     <a href="https://github.com/juanjodz1/fenix-web/issues">github.com/juanjodz1/fenix-web/issues</a>.</p>
 </main>
