@@ -1,0 +1,15 @@
+:root{color-scheme:dark}
+body{margin:0;background:#0F1620;color:#F3E6D8;font:17px/1.6 Inter,system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h1,h2{color:#FFB45A;line-height:1.2}
+h1{font-size:2.2em;margin:.2em 0}
+h2{font-size:1.3em;margin-top:2em}
+a{color:#FFB45A}
+img.portada{width:100%;height:auto;border-radius:14px}
+.cabecera{display:flex;align-items:center;gap:14px}
+.cabecera img{width:56px;height:56px;border-radius:14px}
+.boton{display:inline-block;margin:8px 10px 8px 0;padding:12px 20px;border-radius:999px;background:#FF7A1A;color:#1a0d04;font-weight:700;text-decoration:none}
+.boton.secundario{background:transparent;color:#FFB45A;border:2px solid #FF7A1A}
+.boton[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.nota{color:#C9A98C;font-size:.9em}
+footer{margin-top:48px;color:#C9A98C;font-size:.9em}
